@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #14313d; color: #eef4f2; font: 16px/1.6 "Avenir Next", Verdana, sans-serif; }
+header, main { max-width: 620px; margin: auto; padding: 20px; }
+h1 { font: 3rem/1.1 Didot, Georgia, serif; margin: 20px 0 8px; }
+form { display: grid; gap: 14px; margin-bottom: 32px; }
+label { display: grid; gap: 4px; }
+input, textarea { width: 100%; padding: 10px; font: inherit; border: 0; border-radius: 8px; }
+button { padding: 11px 20px; font: inherit; font-weight: 600; border: 0; border-radius: 99px; background: #e7b75f; color: #14313d; cursor: pointer; }
+button.link { background: none; color: #e7b75f; text-decoration: underline; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+ul { list-style: none; padding: 0; }
+li { margin-bottom: 16px; padding: 20px 32px; border-radius: 48px; background: linear-gradient(90deg, #8fa9ad 0 14px, #234b59 14px calc(100% - 14px), #8fa9ad 0); }
+li.open { background: #eef4f2; color: #14313d; }
+li.open button.link { color: #14313d; }
+li h2 { margin: 0; font-size: 1.2rem; }
+li p { white-space: pre-wrap; overflow-wrap: anywhere; }
+#status { color: #ffb4a8; }

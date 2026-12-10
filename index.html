@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Time Capsule</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Time Capsule</h1>
+    <p>Write to your future self. It stays sealed until the day you choose.</p>
+    <button id="logout" class="link" hidden>Log out</button>
+  </header>
+  <main>
+    <p id="status" role="alert"></p>
+
+    <form id="auth" hidden>
+      <label>Username <input name="username" required minlength="3" maxlength="50"></label>
+      <label>Password <input name="password" type="password" required minlength="6"></label>
+      <button value="login">Log in</button>
+      <button value="register" class="link">Create account</button>
+    </form>
+
+    <section id="app" hidden>
+      <form id="create">
+        <label>Title <input name="title" required maxlength="100"></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <label>Open on <input name="unlock" type="datetime-local" required></label>
+        <button>Seal capsule</button>
+      </form>
+      <ul id="list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
